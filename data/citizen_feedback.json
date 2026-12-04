@@ -1,0 +1,8464 @@
+[
+  {
+    "beat_id": 170,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 466,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 466,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 31,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 532,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 532,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 532,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 132,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 46,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 46,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 88,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 88,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 88,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 154,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 154,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 154,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 344,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 344,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 344,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 583,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 583,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 503,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 503,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 112,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 112,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 112,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 310,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 398,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 398,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 398,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 590,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 254,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 148,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 148,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 195,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 195,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 463,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 69,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 69,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 589,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 589,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 589,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 563,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 563,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 222,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 222,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 222,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 315,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 315,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 282,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 282,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 282,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 356,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 356,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 25,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 25,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 25,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 455,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 455,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 173,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 173,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 146,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 508,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 508,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 508,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 540,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 540,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 540,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 263,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 263,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 135,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 135,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 135,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 366,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 95,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 95,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 95,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 379,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 379,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 379,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 469,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 469,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 469,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 217,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 217,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 319,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 319,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 445,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 445,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 445,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 489,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 115,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 115,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 68,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 68,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 252,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 252,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 576,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 576,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 576,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 352,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 522,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 522,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 512,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 306,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 306,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 215,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 215,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 215,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 279,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 279,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 289,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 289,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 277,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 277,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 277,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 131,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 131,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 131,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 89,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 89,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 89,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 442,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 295,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 295,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 566,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 307,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 307,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 273,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 359,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 483,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 483,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 189,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 181,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 181,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 372,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 372,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 372,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 6,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 6,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 6,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 494,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 417,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 418,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 418,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 418,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 281,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 281,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 201,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 201,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 201,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 381,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 381,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 100,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 100,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 100,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 427,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 516,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 516,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 57,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 206,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 206,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 206,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 207,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 207,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 582,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 582,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 582,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 123,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 123,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 123,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 572,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 48,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 349,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 349,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 421,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 313,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 183,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 183,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 406,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 406,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 406,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 84,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 84,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 153,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 153,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 153,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 86,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 86,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 86,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 229,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 329,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 329,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 329,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 23,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 506,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 506,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 506,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 298,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 546,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 546,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 546,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 214,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 214,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 214,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 391,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 391,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 134,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 56,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 321,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 441,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 129,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 129,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 129,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 542,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 542,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 542,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 564,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 564,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 49,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 49,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 49,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 416,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 416,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 78,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 78,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 159,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 159,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 594,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 594,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 594,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 64,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 64,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 64,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 304,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 304,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 96,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 265,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 265,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 265,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 414,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 414,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 414,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 543,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 341,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 341,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 341,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 407,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 571,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 571,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 54,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 54,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 484,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 210,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 210,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 551,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 551,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 551,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 166,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 166,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 472,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 472,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 118,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 118,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 118,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 452,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 452,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 452,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 271,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 509,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 509,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 509,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 437,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 29,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 29,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 29,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 595,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 595,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 595,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 106,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 106,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 368,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 59,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 59,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 357,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 357,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 152,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 152,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 493,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 5,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 5,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 395,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 395,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 395,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 293,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 38,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 284,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 284,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 284,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 108,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 108,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 324,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 324,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 291,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 291,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 291,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 205,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 205,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 294,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 294,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 160,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 160,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 160,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 371,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 99,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 10,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 10,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 172,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 172,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 309,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 107,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 560,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 560,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 267,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 122,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 314,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 314,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 536,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 536,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 536,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 82,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 82,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 412,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 412,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 412,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 541,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 233,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 510,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 547,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 465,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 198,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 198,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 435,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 308,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 308,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 308,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 27,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 27,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 396,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 396,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 396,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 164,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 164,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 367,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 274,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 274,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 274,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 139,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 139,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 139,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 434,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 447,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 447,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 3,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 3,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 3,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 539,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 539,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 539,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 505,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 393,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 531,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 531,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 531,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 405,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 405,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 405,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 404,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 249,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 380,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 380,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 491,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 491,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 491,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 70,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 70,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 269,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 573,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 573,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 436,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 436,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 436,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 119,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 119,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 51,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 51,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 332,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 332,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 332,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 246,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 246,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 246,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 330,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 330,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 574,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 574,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 574,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 544,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 460,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 460,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 460,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 525,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 568,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 568,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 200,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 11,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 11,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 415,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 415,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 415,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 438,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 438,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 438,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 485,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 485,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 408,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 408,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 408,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 256,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 58,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 20,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 30,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 30,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 30,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 242,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 60,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 449,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 554,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 350,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 569,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 569,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 569,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 499,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 499,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 499,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 382,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 147,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 147,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 228,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 228,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 228,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 239,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 320,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 383,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 383,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 158,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 126,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 126,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 133,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 133,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 133,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 15,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 459,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 348,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 348,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 348,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 387,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 47,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 47,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 47,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 497,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 497,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 596,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 596,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 596,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 150,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 127,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 127,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 464,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 464,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 275,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 275,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 275,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 67,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 480,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 480,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 480,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 312,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 312,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 312,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 578,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 55,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 9,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 9,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 9,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 482,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 482,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 482,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 235,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 500,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 140,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 140,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 433,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 433,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 433,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 231,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 270,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 420,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 420,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 420,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 365,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 365,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 365,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 422,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 185,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 600,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 600,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 600,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 488,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 488,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 443,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 443,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 456,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 375,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 375,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 375,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 248,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 450,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 450,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 486,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 179,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 179,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 369,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 230,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 230,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 230,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 549,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 283,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 283,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 283,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 120,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 92,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 92,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 92,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 74,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 178,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 178,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 178,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 475,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 475,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 240,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 73,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 44,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 44,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 562,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 562,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 174,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 174,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 301,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 258,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 258,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 258,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 302,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 302,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 302,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 327,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 327,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 156,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 156,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 142,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 162,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 162,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 22,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 22,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 22,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 221,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 268,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 268,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 268,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 451,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 451,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 451,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 458,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 458,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 102,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 102,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 593,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 474,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 474,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 224,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 224,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 224,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 141,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 517,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 517,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 517,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 430,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 430,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 430,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 257,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 257,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 257,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 187,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 187,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 203,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 163,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 163,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 163,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 501,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 462,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 462,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 462,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 553,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 553,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 548,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 548,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 548,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 261,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 261,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 261,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 336,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 592,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 592,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 317,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 317,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 545,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 545,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 209,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 209,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 334,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 334,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 110,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 110,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 110,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 389,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 389,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 389,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 386,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 266,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 266,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 75,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 75,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 75,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 354,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 354,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 354,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 492,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 492,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 492,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 347,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 347,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 550,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 511,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 511,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 511,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 370,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 370,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 370,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 526,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 21,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 21,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 523,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 523,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 191,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 191,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 182,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 182,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 182,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 588,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 588,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 169,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 169,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 401,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 401,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 71,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 71,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 598,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 168,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 556,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 446,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 446,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 446,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 361,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 361,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 361,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 431,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 1,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 1,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 1,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 388,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 250,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 250,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 346,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 346,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 346,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 211,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 211,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 85,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 423,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 432,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 340,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 340,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 287,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 287,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 535,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 535,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 528,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 376,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 413,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 413,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 413,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 426,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 426,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 149,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 149,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 149,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 495,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 495,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 136,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 136,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 136,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 454,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 454,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 454,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 403,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 403,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 105,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 105,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 105,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 335,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 101,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 101,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 358,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 358,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 358,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 94,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 94,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 94,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 591,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 585,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 585,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 585,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 461,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 461,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 461,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 237,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 237,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 237,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 128,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 128,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "delay",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 575,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 575,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 28,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 28,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 397,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 397,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 397,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 243,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 243,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 199,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 570,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 219,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 219,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 219,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 225,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 225,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 225,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 16,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 35,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 35,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 514,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 514,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 392,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 400,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 400,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 530,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 530,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 530,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 241,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 241,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 241,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 490,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 490,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 490,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 524,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 272,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 311,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 584,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 584,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 587,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 587,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 587,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 117,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 117,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 117,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 19,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 19,
+    "channel": "helpline",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "good follow-up",
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 19,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "delay",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 529,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "no FIR"
+      ]
+    }
+  },
+  {
+    "beat_id": 290,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "helpful",
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 385,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour",
+        "good follow-up"
+      ]
+    }
+  },
+  {
+    "beat_id": 521,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "helpful"
+      ]
+    }
+  },
+  {
+    "beat_id": 521,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "patrol visible",
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 7,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "negative",
+      "tags": [
+        "delay"
+      ]
+    }
+  },
+  {
+    "beat_id": 7,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "neutral",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 124,
+    "channel": "meeting",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "rude behaviour"
+      ]
+    }
+  },
+  {
+    "beat_id": 124,
+    "channel": "app",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "patrol visible"
+      ]
+    }
+  },
+  {
+    "beat_id": 557,
+    "channel": "walk-in",
+    "feedback": {
+      "sentiment": "positive",
+      "tags": [
+        "good follow-up"
+      ]
+    }
+  }
+]
