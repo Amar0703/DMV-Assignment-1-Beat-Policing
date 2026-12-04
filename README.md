@@ -2,7 +2,7 @@
 
 **Student:** Amar Kumawat | **Roll No.:** 12413018 | **Branch:** Data Science and Analytics (2024-2028)
 **Course:** Data Mining and Visualization | IIIT Sonepat
-**Repository:** https://github.com/YOUR-USERNAME/DMV-Assignment-1-Beat-Policing
+**Repository:** https://github.com/Amar0703/DMV-Assignment-1-Beat-Policing
 
 ## Problem
 Identify which structural, technological and community-engagement factors explain differences in citizen
